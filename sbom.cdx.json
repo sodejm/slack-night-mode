@@ -1,0 +1,1686 @@
+{
+  "$schema": "https://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "bom-ref": "repository:sodejm/slack-night-mode",
+      "name": "slack-night-mode",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/sodejm/slack-night-mode"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "application",
+      "bom-ref": "tool:sassc",
+      "name": "sassc",
+      "description": "Build compiler used by Makefile; version is not pinned."
+    },
+    {
+      "type": "application",
+      "bom-ref": "tool:make",
+      "name": "make",
+      "description": "Build tool used by helper scripts; version is not pinned."
+    },
+    {
+      "type": "application",
+      "bom-ref": "tool:bash",
+      "name": "bash",
+      "description": "Shell used by helper scripts; version is not pinned."
+    },
+    {
+      "type": "application",
+      "bom-ref": "tool:xclip",
+      "name": "xclip",
+      "description": "Clipboard tool used by copy_raw.sh; version is not pinned."
+    },
+    {
+      "type": "application",
+      "bom-ref": "tool:sqlite3",
+      "name": "sqlite3",
+      "description": "Database tool used by update_firefox.sh; version is not pinned."
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:Makefile",
+      "name": "Makefile",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "481c6c0a62f685eaa0961cda6a2e2bdb12d607d51df0cbf5cc031cd38f0efb65"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:bin/copy_raw.sh",
+      "name": "bin/copy_raw.sh",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "65e8d27da39399ec5337e08e5d7e806d24385b0a50c7e2fae41ed3f919220524"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:bin/linkify_changelog.sh",
+      "name": "bin/linkify_changelog.sh",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "54e06faecf7023e71d7c8a72654e44ee1334bf0d49b9ca31db62bb13f6e90c59"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:bin/update_firefox.sh",
+      "name": "bin/update_firefox.sh",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fb4b194ab0d7ff573e10a6f25cb1a63601fc6d70ffab55c99b0dbf377289f751"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:css/black.css",
+      "name": "css/black.css",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1354015d4111e79e3c7311f9b6180ff07a04b794fe5acf1303c11129ae211f06"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:css/raw/black.css",
+      "name": "css/raw/black.css",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "115d799ca0f7491bfe61963803babe5cb71b551e66bed9b210f7769deffaed86"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:css/raw/variants/arc-dark.css",
+      "name": "css/raw/variants/arc-dark.css",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "82d9591e153a860cb130404fa1bed82a4b1351c0b2125f426e55c5f8185d3cce"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:css/raw/variants/aubergine-monospaced.css",
+      "name": "css/raw/variants/aubergine-monospaced.css",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "aee9edb3871ded841f44fbe7602c5c81fa8bc85390e9969805fab1bfb4b96122"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:css/raw/variants/aubergine.css",
+      "name": "css/raw/variants/aubergine.css",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d0f5f62b0e0b8bc04c093756ed1ebf5a23976ef7f59a7853e84a5873bffc8c9e"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:css/raw/variants/black-monospaced.css",
+      "name": "css/raw/variants/black-monospaced.css",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3b98246eb7e46ddbda27a9d0b5f75224c3f605d6bd080cd893403afbd682f76c"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:css/raw/variants/midnight-blue-monospaced.css",
+      "name": "css/raw/variants/midnight-blue-monospaced.css",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e66577e45abeb7dcd0391ae95d36bb9cc69f7ac30d568e8fc34a15efbdb47c1e"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:css/raw/variants/midnight-blue.css",
+      "name": "css/raw/variants/midnight-blue.css",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "759a75362e6b8f2961d99dc56d96b4eb966994e902570a5f3d096f10bc9bf266"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:css/raw/variants/solarized-dark.css",
+      "name": "css/raw/variants/solarized-dark.css",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bed7f78e9877e4167cf7b6c87f38189e30ef0bbfb53a113767963453d47d91f4"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:css/raw/variants/solarized-light.css",
+      "name": "css/raw/variants/solarized-light.css",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "84b578cff6abc04b38dac68d2b7b431a43cd656a848226bcff20d10a391b5fb4"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:css/variants/arc-dark.css",
+      "name": "css/variants/arc-dark.css",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6dcec20ad430bc023b97600977ba6715c9530452be6da378d260bd4909a9e0d5"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:css/variants/aubergine-monospaced.css",
+      "name": "css/variants/aubergine-monospaced.css",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d61bf0c44a58ae31ca08505814916957dbb8c1124abba1aa0d63a25fee53d53b"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:css/variants/aubergine.css",
+      "name": "css/variants/aubergine.css",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7cb3d0760f13241d16d781b65f7436e71e93ade70175eecfc55b6e7838934c71"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:css/variants/black-monospaced.css",
+      "name": "css/variants/black-monospaced.css",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "222e18635a8eb0dbe00800bfbfb9bcbe4716b1265eec84e24b74e10427aa7843"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:css/variants/midnight-blue-monospaced.css",
+      "name": "css/variants/midnight-blue-monospaced.css",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a2947887e5c2a7de3e88a96a044b580a27dd14a7e0f858418fb93abc2eb9709e"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:css/variants/midnight-blue.css",
+      "name": "css/variants/midnight-blue.css",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "535448eb29b1f8da6c49e66d78da1344029a6c2e8bedbc200853af80b0c7a5b6"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:css/variants/solarized-dark.css",
+      "name": "css/variants/solarized-dark.css",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7cdc8ee4f1cd14cb207ac8f542cb0f34ecbd39fc86c93947c81486bd12fa2a7e"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:css/variants/solarized-light.css",
+      "name": "css/variants/solarized-light.css",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0318ddbbfcef155f9927e4402532862ca1a1eabe23409e4f65b3b26400a2c596"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/helpers/_mixins.scss",
+      "name": "scss/helpers/_mixins.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "76a38d99a842da0b5a052f94ca842d70c58975d87c5621b508add828ee99f658"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/helpers/_variables.scss",
+      "name": "scss/helpers/_variables.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0475a0ec08e97faf488ec78db852c6089455e348dfff781fb26d83e4494ecbd2"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/layout/_alerts.scss",
+      "name": "scss/layout/_alerts.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "649c422610b1cc35c191b093069ea3c06846ac4b91b1fd078235dca4ce2d6047"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/layout/_base.scss",
+      "name": "scss/layout/_base.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5565abacd9f197f60d9ce7d7309d8f28f72ae9d6f92a1f7b08c759dc7ddbe0c7"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/layout/_dialog.scss",
+      "name": "scss/layout/_dialog.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c5aaf5424e783d855c739d946cbd8df6cc0ec30f10b53c324a943cbecc8b61ac"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/layout/_scrollbar.scss",
+      "name": "scss/layout/_scrollbar.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "00b489ce04b78fb5c6c720fb624da9145f80f2fac996fda0c209fcaeb4306f07"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/layout/_sidebar.scss",
+      "name": "scss/layout/_sidebar.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "da1e35c07d91bfc1af0e6162287774c3cea17a5e8a6ee51484a7c57d88f8bfc9"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/main.scss",
+      "name": "scss/main.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b124e7922e4dde4b8278c66ab198fad80c085d4a9792b764153d72cae5dfe6b5"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/_color-overrides.scss",
+      "name": "scss/modules/_color-overrides.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a5f642f135adb14bc0e24d545cd65c0ef1d08ebfd4f7d45e012421402e893f91"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/_hacks.scss",
+      "name": "scss/modules/_hacks.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "be64a357e6032c0a596795186933b63147c991fa592e1e2465822b1b202835f4"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/_loader.scss",
+      "name": "scss/modules/_loader.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bbd5b5c238f09a9f385abec03d2440c808d3de0c307b773bfffa1243c3f68a50"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/emojis/_base.scss",
+      "name": "scss/modules/emojis/_base.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f69ac10003f0585d8c2dc61c8526b62e057e9c3e20ad695f0d867cd657c19078"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/emojis/_current_status.scss",
+      "name": "scss/modules/emojis/_current_status.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d43f6cfae7c4fafa6d06778c18f9759c83963d656234613ebc1f1cd722beea49"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/emojis/_reactions.scss",
+      "name": "scss/modules/emojis/_reactions.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b19fe8907ce014035ed0677a7fe37b19c0979207ddc27ae0044bf91b160a9423"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/flexpane/_base.scss",
+      "name": "scss/modules/flexpane/_base.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "17752cf4b32be18871db8fa681702e064eecf42fe36dabbad939bab4d6220d53"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/flexpane/_channel.scss",
+      "name": "scss/modules/flexpane/_channel.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fdbb83942db591529c77e745d0df3ed08971b4720e7f1bc30e803d86575daf44"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/flexpane/_download.scss",
+      "name": "scss/modules/flexpane/_download.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5952562c41a61da244fd45908c755efde290d5302978b6caf8301d655672f658"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/flexpane/_files.scss",
+      "name": "scss/modules/flexpane/_files.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e4e59ee500d6b5900d17c8e614dccc6504b80693f07d6552299344fc5730b923"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/flexpane/_groups.scss",
+      "name": "scss/modules/flexpane/_groups.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b2e4da0feca6732c5f92c745708ab46287922263457ff8637755d58d9c27ef44"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/flexpane/_mentions.scss",
+      "name": "scss/modules/flexpane/_mentions.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2288669a33e5a7b9b6daca6de7101dbd380029896fbe8f76778c7299367084a4"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/flexpane/_reactions.scss",
+      "name": "scss/modules/flexpane/_reactions.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1a93a30f5396f2e4f87020528e035b7e78de0b058b4dc0f7cb597b2e2460cc95"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/flexpane/_search.scss",
+      "name": "scss/modules/flexpane/_search.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "75362217f208a0924af25c5f4fa2352ffdebb968668785156e27dcd96a77c049"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/flexpane/_shortcuts.scss",
+      "name": "scss/modules/flexpane/_shortcuts.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b946c3585aad9f833f89accc99cda0e210afac29ea54f8856ad446e0f2909ec4"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/flexpane/_starred.scss",
+      "name": "scss/modules/flexpane/_starred.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "727a7819744ec969af1861aab861472a83f4e13111e61e4c93616e595ed4b61c"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/flexpane/_team.scss",
+      "name": "scss/modules/flexpane/_team.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0256157e2eb660fc2e2989caa5d5e38591a975a6083baf5910e1b17ad48a538d"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/flexpane/_threads.scss",
+      "name": "scss/modules/flexpane/_threads.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "cc798774e4df99f732b67dc6b0a383c964cba09a3ac7fc692386c962d433cfe7"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/flexpane/_whats-new.scss",
+      "name": "scss/modules/flexpane/_whats-new.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ce7a953cd7659eb4b080fb4934a278e6f3c6d663398de4b9664dfeafa777e70a"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/header/_base.scss",
+      "name": "scss/modules/header/_base.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ee49d40f0ef844e3c3dbf5a87d5177f6f44860489e609e3d2b4e684e14961563"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/header/_day-divider.scss",
+      "name": "scss/modules/header/_day-divider.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b81afb2b1dc585815ca0f7121366ddb37113e5a15c060782611db3051fc52d97"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/header/_search.scss",
+      "name": "scss/modules/header/_search.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2208072b01f1eaec75420cb14b77087fcf0cd177efea0e3552ff1a5b4e18dbc8"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/inputs/_base.scss",
+      "name": "scss/modules/inputs/_base.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "deae2ed3087cf1df5efd929714e5da0c24c2ac673ad96607f9010585f12effe8"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/inputs/_datepicker.scss",
+      "name": "scss/modules/inputs/_datepicker.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "289dd1dda520dc396b2321f8bbeafba525552c61cb6c05ee2c5dcee67074c655"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/inputs/_filter-select.scss",
+      "name": "scss/modules/inputs/_filter-select.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a180460ac99f7b99c9f2e69fde8195949950234814f62c5a8dcb00560c29a6e5"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/inputs/_label.scss",
+      "name": "scss/modules/inputs/_label.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8af1e6db4ebbec52809b79a8cf42c2963facf498dc67ac0aca2005de1bf75c10"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/inputs/_messaging.scss",
+      "name": "scss/modules/inputs/_messaging.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "45a93b96dfd45c5b5a6f0c5535c57ef06e239fc261415bb44728d825ae9b300a"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/inputs/_select.scss",
+      "name": "scss/modules/inputs/_select.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b8fe79bac112edb3df4d892c1c435c1b43c3651ea2fe48ee1295192fae213c0d"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/inputs/_toggle.scss",
+      "name": "scss/modules/inputs/_toggle.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0837cd3eca69f2cd4f76fbc72ec7ddca56c9e84d6fd9f72b8165b22f0bf77a11"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/menu/_autocomplete.scss",
+      "name": "scss/modules/menu/_autocomplete.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "874316122f4dbb92f25fe5d9563d20159bc019cc87101e1952c4f2f488d6109c"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/menu/_base.scss",
+      "name": "scss/modules/menu/_base.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "868ccaff62a5218d58c2dc23f4f68afe14e2a1cada1ba5cbc1c293092979fe20"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/menu/_calendar.scss",
+      "name": "scss/modules/menu/_calendar.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c06a3bcaf323042939041d1ef890d446097487aad0a8dfd4a808ec987c890cce"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/menu/_filters.scss",
+      "name": "scss/modules/menu/_filters.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "192818fe00a12f4130761c41bec2ea2fd239536b630766a7764d2831ac7081fb"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/menu/_popover.scss",
+      "name": "scss/modules/menu/_popover.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "97e8001514d5b6d7a9dc8d1fed4376ffd210f97f1347b63f4925969a062736e4"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/menu/_tabcomplete.scss",
+      "name": "scss/modules/menu/_tabcomplete.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c3a0e51955d5f3cca8307fcbd104c58d28826aa88339ee16971771a7beeb9c7f"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/menu/_team.scss",
+      "name": "scss/modules/menu/_team.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "979c442ae253f2ae0bd40401355ed6055e6a22fdc2a8dce2a304f1e18f656e46"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/messaging/_attachments.scss",
+      "name": "scss/modules/messaging/_attachments.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b7abdac1792e10834b95cb2e80e073402eb91f3ced1d29eb6dfabfd365e2af95"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/messaging/_banners.scss",
+      "name": "scss/modules/messaging/_banners.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "13fb06700d138717060aec2947af8885b1b856bacbf4f9175403ada63fd6fa0a"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/messaging/_base.scss",
+      "name": "scss/modules/messaging/_base.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0c3ee35a47efe71039acd0fc0727eb1538ae4a4103574bb8047abe76645a62b0"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/messaging/_code.scss",
+      "name": "scss/modules/messaging/_code.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a181ea105d082591b20b622a3926fa9fdcf656a35ab83470f5887d916e625145"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/messaging/_dense.scss",
+      "name": "scss/modules/messaging/_dense.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d3f02f8eba86db7a214ddb0bb28b3306d06c943036da6f7d5576e71592afbe38"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/messaging/_light.scss",
+      "name": "scss/modules/messaging/_light.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b3341b1b94a3f937ab86b1bd89f27bb933373259413f1f71ae129a27199d760d"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/messaging/_overlay.scss",
+      "name": "scss/modules/messaging/_overlay.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f4f6dec6eee0c7fa920dcad0a74aea245525f26dc4484cecc694d94ca597a1fe"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/messaging/_quotes.scss",
+      "name": "scss/modules/messaging/_quotes.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e75b7d3a7125077c368e6703c5595ab516944008f2bc79c3aab041cf763ab8b4"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/messaging/_threads.scss",
+      "name": "scss/modules/messaging/_threads.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a13c18d6af5d643af793ef65a33ac7f0a497a7dd2bdff8a8bcb7ddabc69b72ad"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/messaging/_unreads.scss",
+      "name": "scss/modules/messaging/_unreads.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "de2ff34ab9db1d03a4a4bbaca1571af5388b609a104f01126f6e3b4774e2ea47"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/modals/_apps.scss",
+      "name": "scss/modules/modals/_apps.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ef798428d69885dc5b5123486ee8ad9de1451f46c17667658a295678f6238bce"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/modals/_base.scss",
+      "name": "scss/modules/modals/_base.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "aa8651cace33c583fc9bd69e136a848f8bec8021468f93cb37444b89154c7d81"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/modals/_call.scss",
+      "name": "scss/modules/modals/_call.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "75458c20b5197386529f301470e82cd518dd9c9c45d38f854f756ed4e1aca125"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/modals/_channel.scss",
+      "name": "scss/modules/modals/_channel.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "89fbd5813c21955a9df557b739dc329a9feb3d3efd06db846b1c47752c83a840"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/modals/_channels.scss",
+      "name": "scss/modules/modals/_channels.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c8f872c131406ee0accfb8341ed04cd032769c8bdef5991fb47ab3948ca6b5a2"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/modals/_dialog.scss",
+      "name": "scss/modules/modals/_dialog.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f5404b98d502a01d19f2ff274cd4d42d4e4cd0baa587e868c4c4d59265d058c3"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/modals/_direct-messages.scss",
+      "name": "scss/modules/modals/_direct-messages.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "db6b8f504c5e1be24dd36b71603c22bc74360c4fcd8755a3773a935771d52084"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/modals/_file.scss",
+      "name": "scss/modules/modals/_file.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9eda7a851aaa0f75997c0c053a18eaaf8b5cf63749b97b23c86f3a84336658d2"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/modals/_help.scss",
+      "name": "scss/modules/modals/_help.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "64e1b3508518361b167809092f3c1f43e3bedcc2bc085cbe3d1ba25f73f51d33"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/modals/_invite.scss",
+      "name": "scss/modules/modals/_invite.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5c29a6909d099b68ec1341cbd37a2a29dbfa5fd07652380e5e1a1c048dcc6eef"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/modals/_keyboard-shortcuts.scss",
+      "name": "scss/modules/modals/_keyboard-shortcuts.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d978585d4f98fb27a732f993ff09a6cd6742af03c621fa8eed6406c03609053c"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/modals/_preferences.scss",
+      "name": "scss/modules/modals/_preferences.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "490321c1e6f1cb2acbec36054ad50ffb9283946b36a8c61559474ce1de8f8c3c"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/modals/_profile.scss",
+      "name": "scss/modules/modals/_profile.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "597f7af2242fb5bd4e0c94f2d73eb97583b59b6c5ae1a97b4bccb2fd1b32fbb6"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/modals/_quick-search.scss",
+      "name": "scss/modules/modals/_quick-search.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "829ff01c679d7579caccbc8b226fa5ea501312fb12872db1ae9c8fd4b481cff2"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/modals/_share.scss",
+      "name": "scss/modules/modals/_share.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3ff99c1b075f3237337e364d783b549264ce411c55a42db316d602f037427e7a"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/pages/_api.scss",
+      "name": "scss/modules/pages/_api.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8f995d0274d84d7562168c7bbf1949632d0f73febe00bb650f40fdda3d6128f8"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/pages/_apps.scss",
+      "name": "scss/modules/pages/_apps.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8a45e2d2356bd98c63a6bf5f5df2de6c2c1a417b2f05472b3351300ffa3acd64"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/pages/_legal.scss",
+      "name": "scss/modules/pages/_legal.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6d6d20a4dc7670406c79384bcc471f095bafb50f09eaaf64a5a7362986aa7ea2"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/pages/_oauth.scss",
+      "name": "scss/modules/pages/_oauth.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e52eb5addef47e9fecb8e31dc4dac8f5c2ee3fdc582fcb18752ad6b641d5b1eb"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/pages/_spaces.scss",
+      "name": "scss/modules/pages/_spaces.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "556b9fc108998867ffdba183b89078d2d9701add454c3ead0ee8b98b232bd2e5"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/pages/admin/_account.scss",
+      "name": "scss/modules/pages/admin/_account.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b41699b180425b8dd88f3e260061638e87b3b1025c53c945c652bca8b0e22505"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/pages/admin/_base.scss",
+      "name": "scss/modules/pages/admin/_base.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6533c054e94abb983745291334ebf8d3522577489ebac0fbdb0a0e008abbe6f5"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/pages/admin/_billing.scss",
+      "name": "scss/modules/pages/admin/_billing.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2223e37438707f2e4dec157e3aa76a64cac32479a66833f08903cee496522ccc"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/pages/admin/_customize.scss",
+      "name": "scss/modules/pages/admin/_customize.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "88fcc34a66908f7a7a45e1806cd6a344540a7bdc7261427efa9e289f60d481d8"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/pages/admin/_directory.scss",
+      "name": "scss/modules/pages/admin/_directory.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "711269d06c99fd042a1e2d776033dd4566f9d1c75e87a24f00f706850d984bd2"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/pages/admin/_enterprise.scss",
+      "name": "scss/modules/pages/admin/_enterprise.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "98c6a10c7a908180d302d3a83256438c6067d99dc53d296f6dcbc8fe54e7392e"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/pages/admin/_files.scss",
+      "name": "scss/modules/pages/admin/_files.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a1c346ec8d0cfabfbadd16ae98a81b0b2f8dc60cc9e0dccf12742fa1908d3bb0"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/pages/admin/_help.scss",
+      "name": "scss/modules/pages/admin/_help.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4f2cad0c8cb1a5094b9d0e46a18006ae8948ec018e61c1dc5d3310fdeece4be1"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/pages/admin/_nav.scss",
+      "name": "scss/modules/pages/admin/_nav.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8ee35e28d59216c90f60c054747d3cddc112bef07d394ae06e4fab002bfe683b"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/pages/admin/_settings.scss",
+      "name": "scss/modules/pages/admin/_settings.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3643c6b833acfcb77ba33808ab9c6ad6759359300368f3a2d0f51ce07b6b6526"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/pages/admin/_tooltips.scss",
+      "name": "scss/modules/pages/admin/_tooltips.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "84387055d833fd08cb2d3db493312fbc22d2b84ca4cf63732171f12dfc26dd53"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/team/_base.scss",
+      "name": "scss/modules/team/_base.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "da4ca0e23c19c756e672d0ed28f948c1eec5e725644ee6374afc88d24969cb00"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/tooltips/_base.scss",
+      "name": "scss/modules/tooltips/_base.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8573075c2e1e25d7a8d863743186008b11530d5c1eba3d042c142f65493fc4b8"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/tooltips/_coachmarks.scss",
+      "name": "scss/modules/tooltips/_coachmarks.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "77ea74d80cda78798ce4ab6e05dddbc7f37bd6de7b58ccd3ef2695ca99f2c46a"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/modules/tooltips/_member.scss",
+      "name": "scss/modules/tooltips/_member.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6cdd5e41fccd9037e6c87f87569922dbad60844df765ab12b11a346c1b97ddba"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/styles.scss",
+      "name": "scss/styles.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5f33b2a381a60deddb74678a007a76672730f449c89c727d6a8a55bb99083f74"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/themes/_arc-dark.scss",
+      "name": "scss/themes/_arc-dark.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "983a66ae39bf12cf55cb0ddf2e1e3249e54913c7df604089cecd01a02bc09872"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/themes/_aubergine.scss",
+      "name": "scss/themes/_aubergine.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8249f29afeebb23e57859c0f04edb9f8b58685422bd17b0c597b7125906ab75b"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/themes/_midnight-blue.scss",
+      "name": "scss/themes/_midnight-blue.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f86bb088eb232a5a8c9d8daa3f61cd7843fab7ca04a109def723b21b28295a16"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/themes/_monospaced.scss",
+      "name": "scss/themes/_monospaced.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ad66e9798bcab06a83f510db856ac41849e13996871c15956d5849b8595251da"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/themes/_solarized-dark.scss",
+      "name": "scss/themes/_solarized-dark.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "760a2f38f27d01cfa0b5118e28fb70430d3a84b0ec2f5a69623295232152cec8"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/themes/_solarized-light.scss",
+      "name": "scss/themes/_solarized-light.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bf38281aa1d347c049e42040ba4359a577f976323e7db188f15805a0ced006b4"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/themes/build-variants/arc-dark--main.scss",
+      "name": "scss/themes/build-variants/arc-dark--main.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "edca2801de70b6d8c62fb3720da7e35cdd5e4e3b94b73ed04db40ee08c53bfeb"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/themes/build-variants/arc-dark--styles.scss",
+      "name": "scss/themes/build-variants/arc-dark--styles.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2cfb97f6212901475c1c5ff5d556e7d5fa763e98e975c9e4dc94f412548a5f36"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/themes/build-variants/aubergine--main.scss",
+      "name": "scss/themes/build-variants/aubergine--main.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "72902562860765a1aa52b91e88317270e7b045d317c5ddb53a127235dd8c4e21"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/themes/build-variants/aubergine--styles.scss",
+      "name": "scss/themes/build-variants/aubergine--styles.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3c74ebcedd0c811ad8c91a835ff1b3a1d784ccb3b0f02b5defbb687eb27972fa"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/themes/build-variants/aubergine-monospaced--main.scss",
+      "name": "scss/themes/build-variants/aubergine-monospaced--main.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d78dec835b85c25cad67228ae40a738621a963aaf78d373472a2a2eecd059089"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/themes/build-variants/aubergine-monospaced--styles.scss",
+      "name": "scss/themes/build-variants/aubergine-monospaced--styles.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0bc1775be6a4ff7d56a04ab3f2fe4fe36b1300b8dc684a34a411a67d52d4c4d2"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/themes/build-variants/black-monospaced--main.scss",
+      "name": "scss/themes/build-variants/black-monospaced--main.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8df508f2388d471aabecd619c31e95ce7d83732fb1e5cacd36e2614600f57f67"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/themes/build-variants/black-monospaced--styles.scss",
+      "name": "scss/themes/build-variants/black-monospaced--styles.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "32bb7719bca9f814ae8a4a6794ee45099cafbd6e98ed3f74a792ab5c29c29a78"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/themes/build-variants/midnight-blue--main.scss",
+      "name": "scss/themes/build-variants/midnight-blue--main.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "34dffe264a082664a729f5fe26e1e7b0e3e8ff38ade8fadd0be90c1b1d960720"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/themes/build-variants/midnight-blue--styles.scss",
+      "name": "scss/themes/build-variants/midnight-blue--styles.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "596a579c2b23e6d6d854ec25c0452c5f64c2890d3d27c96bcc463789fa7a80f2"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/themes/build-variants/midnight-blue-monospaced--main.scss",
+      "name": "scss/themes/build-variants/midnight-blue-monospaced--main.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7ad9bc1cd7cfae12e42203e99c661291050a20845a9f20415517705033f96a0b"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/themes/build-variants/midnight-blue-monospaced--styles.scss",
+      "name": "scss/themes/build-variants/midnight-blue-monospaced--styles.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4e66b60d3963d43e4df907b1b9ba7f84d1dd60a0b9f0efa07653bcf1c2596a98"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/themes/build-variants/solarized-dark--main.scss",
+      "name": "scss/themes/build-variants/solarized-dark--main.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1868e7ab89ae2a1b49e1974b53bc8a9ef9bc130c55b3741b6255e664edda0c27"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/themes/build-variants/solarized-dark--styles.scss",
+      "name": "scss/themes/build-variants/solarized-dark--styles.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "afc2d0d13b46f6e0300924aa8753c65ff70dcb56db3fa32d5c4d68ff3477e405"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/themes/build-variants/solarized-light--main.scss",
+      "name": "scss/themes/build-variants/solarized-light--main.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b13688b11d29be3b79e6307b806ba2590bf7949414b116ba1fe579e8b8e9d4c4"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:scss/themes/build-variants/solarized-light--styles.scss",
+      "name": "scss/themes/build-variants/solarized-light--styles.scss",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "36a318ac44621c24b6e178daf965cc2c866fc589c4a43c038d5e5f3126ae1e87"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "repository:sodejm/slack-night-mode",
+      "dependsOn": [
+        "file:Makefile",
+        "file:bin/copy_raw.sh",
+        "file:bin/linkify_changelog.sh",
+        "file:bin/update_firefox.sh",
+        "file:css/black.css",
+        "file:css/raw/black.css",
+        "file:css/raw/variants/arc-dark.css",
+        "file:css/raw/variants/aubergine-monospaced.css",
+        "file:css/raw/variants/aubergine.css",
+        "file:css/raw/variants/black-monospaced.css",
+        "file:css/raw/variants/midnight-blue-monospaced.css",
+        "file:css/raw/variants/midnight-blue.css",
+        "file:css/raw/variants/solarized-dark.css",
+        "file:css/raw/variants/solarized-light.css",
+        "file:css/variants/arc-dark.css",
+        "file:css/variants/aubergine-monospaced.css",
+        "file:css/variants/aubergine.css",
+        "file:css/variants/black-monospaced.css",
+        "file:css/variants/midnight-blue-monospaced.css",
+        "file:css/variants/midnight-blue.css",
+        "file:css/variants/solarized-dark.css",
+        "file:css/variants/solarized-light.css",
+        "file:scss/helpers/_mixins.scss",
+        "file:scss/helpers/_variables.scss",
+        "file:scss/layout/_alerts.scss",
+        "file:scss/layout/_base.scss",
+        "file:scss/layout/_dialog.scss",
+        "file:scss/layout/_scrollbar.scss",
+        "file:scss/layout/_sidebar.scss",
+        "file:scss/main.scss",
+        "file:scss/modules/_color-overrides.scss",
+        "file:scss/modules/_hacks.scss",
+        "file:scss/modules/_loader.scss",
+        "file:scss/modules/emojis/_base.scss",
+        "file:scss/modules/emojis/_current_status.scss",
+        "file:scss/modules/emojis/_reactions.scss",
+        "file:scss/modules/flexpane/_base.scss",
+        "file:scss/modules/flexpane/_channel.scss",
+        "file:scss/modules/flexpane/_download.scss",
+        "file:scss/modules/flexpane/_files.scss",
+        "file:scss/modules/flexpane/_groups.scss",
+        "file:scss/modules/flexpane/_mentions.scss",
+        "file:scss/modules/flexpane/_reactions.scss",
+        "file:scss/modules/flexpane/_search.scss",
+        "file:scss/modules/flexpane/_shortcuts.scss",
+        "file:scss/modules/flexpane/_starred.scss",
+        "file:scss/modules/flexpane/_team.scss",
+        "file:scss/modules/flexpane/_threads.scss",
+        "file:scss/modules/flexpane/_whats-new.scss",
+        "file:scss/modules/header/_base.scss",
+        "file:scss/modules/header/_day-divider.scss",
+        "file:scss/modules/header/_search.scss",
+        "file:scss/modules/inputs/_base.scss",
+        "file:scss/modules/inputs/_datepicker.scss",
+        "file:scss/modules/inputs/_filter-select.scss",
+        "file:scss/modules/inputs/_label.scss",
+        "file:scss/modules/inputs/_messaging.scss",
+        "file:scss/modules/inputs/_select.scss",
+        "file:scss/modules/inputs/_toggle.scss",
+        "file:scss/modules/menu/_autocomplete.scss",
+        "file:scss/modules/menu/_base.scss",
+        "file:scss/modules/menu/_calendar.scss",
+        "file:scss/modules/menu/_filters.scss",
+        "file:scss/modules/menu/_popover.scss",
+        "file:scss/modules/menu/_tabcomplete.scss",
+        "file:scss/modules/menu/_team.scss",
+        "file:scss/modules/messaging/_attachments.scss",
+        "file:scss/modules/messaging/_banners.scss",
+        "file:scss/modules/messaging/_base.scss",
+        "file:scss/modules/messaging/_code.scss",
+        "file:scss/modules/messaging/_dense.scss",
+        "file:scss/modules/messaging/_light.scss",
+        "file:scss/modules/messaging/_overlay.scss",
+        "file:scss/modules/messaging/_quotes.scss",
+        "file:scss/modules/messaging/_threads.scss",
+        "file:scss/modules/messaging/_unreads.scss",
+        "file:scss/modules/modals/_apps.scss",
+        "file:scss/modules/modals/_base.scss",
+        "file:scss/modules/modals/_call.scss",
+        "file:scss/modules/modals/_channel.scss",
+        "file:scss/modules/modals/_channels.scss",
+        "file:scss/modules/modals/_dialog.scss",
+        "file:scss/modules/modals/_direct-messages.scss",
+        "file:scss/modules/modals/_file.scss",
+        "file:scss/modules/modals/_help.scss",
+        "file:scss/modules/modals/_invite.scss",
+        "file:scss/modules/modals/_keyboard-shortcuts.scss",
+        "file:scss/modules/modals/_preferences.scss",
+        "file:scss/modules/modals/_profile.scss",
+        "file:scss/modules/modals/_quick-search.scss",
+        "file:scss/modules/modals/_share.scss",
+        "file:scss/modules/pages/_api.scss",
+        "file:scss/modules/pages/_apps.scss",
+        "file:scss/modules/pages/_legal.scss",
+        "file:scss/modules/pages/_oauth.scss",
+        "file:scss/modules/pages/_spaces.scss",
+        "file:scss/modules/pages/admin/_account.scss",
+        "file:scss/modules/pages/admin/_base.scss",
+        "file:scss/modules/pages/admin/_billing.scss",
+        "file:scss/modules/pages/admin/_customize.scss",
+        "file:scss/modules/pages/admin/_directory.scss",
+        "file:scss/modules/pages/admin/_enterprise.scss",
+        "file:scss/modules/pages/admin/_files.scss",
+        "file:scss/modules/pages/admin/_help.scss",
+        "file:scss/modules/pages/admin/_nav.scss",
+        "file:scss/modules/pages/admin/_settings.scss",
+        "file:scss/modules/pages/admin/_tooltips.scss",
+        "file:scss/modules/team/_base.scss",
+        "file:scss/modules/tooltips/_base.scss",
+        "file:scss/modules/tooltips/_coachmarks.scss",
+        "file:scss/modules/tooltips/_member.scss",
+        "file:scss/styles.scss",
+        "file:scss/themes/_arc-dark.scss",
+        "file:scss/themes/_aubergine.scss",
+        "file:scss/themes/_midnight-blue.scss",
+        "file:scss/themes/_monospaced.scss",
+        "file:scss/themes/_solarized-dark.scss",
+        "file:scss/themes/_solarized-light.scss",
+        "file:scss/themes/build-variants/arc-dark--main.scss",
+        "file:scss/themes/build-variants/arc-dark--styles.scss",
+        "file:scss/themes/build-variants/aubergine--main.scss",
+        "file:scss/themes/build-variants/aubergine--styles.scss",
+        "file:scss/themes/build-variants/aubergine-monospaced--main.scss",
+        "file:scss/themes/build-variants/aubergine-monospaced--styles.scss",
+        "file:scss/themes/build-variants/black-monospaced--main.scss",
+        "file:scss/themes/build-variants/black-monospaced--styles.scss",
+        "file:scss/themes/build-variants/midnight-blue--main.scss",
+        "file:scss/themes/build-variants/midnight-blue--styles.scss",
+        "file:scss/themes/build-variants/midnight-blue-monospaced--main.scss",
+        "file:scss/themes/build-variants/midnight-blue-monospaced--styles.scss",
+        "file:scss/themes/build-variants/solarized-dark--main.scss",
+        "file:scss/themes/build-variants/solarized-dark--styles.scss",
+        "file:scss/themes/build-variants/solarized-light--main.scss",
+        "file:scss/themes/build-variants/solarized-light--styles.scss",
+        "tool:bash",
+        "tool:make",
+        "tool:sassc",
+        "tool:sqlite3",
+        "tool:xclip"
+      ]
+    },
+    {
+      "ref": "tool:sassc"
+    },
+    {
+      "ref": "tool:make"
+    },
+    {
+      "ref": "tool:bash"
+    },
+    {
+      "ref": "tool:xclip"
+    },
+    {
+      "ref": "tool:sqlite3"
+    }
+  ]
+}
